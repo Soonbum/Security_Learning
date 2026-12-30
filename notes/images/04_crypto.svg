@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="330" fill="#ffffff"/>
+<g font-size="17" font-weight="700" fill="#1a202c" text-anchor="start"><text x="20" y="30">대칭키: 같은 열쇠로 잠그고 연다</text><text x="20" y="195">공개키: 공개키로 잠그고, 짝이 되는 개인키로만 연다</text></g>
+<g stroke-width="2">
+<rect x="20" y="62" width="120" height="56" rx="8" fill="#f7fafc" stroke="#4a5568"/><rect x="320" y="62" width="120" height="56" rx="8" fill="#edf2f7" stroke="#4a5568"/><rect x="620" y="62" width="120" height="56" rx="8" fill="#f7fafc" stroke="#4a5568"/>
+<rect x="20" y="227" width="120" height="56" rx="8" fill="#f7fafc" stroke="#4a5568"/><rect x="320" y="227" width="120" height="56" rx="8" fill="#edf2f7" stroke="#4a5568"/><rect x="620" y="227" width="120" height="56" rx="8" fill="#f7fafc" stroke="#4a5568"/>
+</g>
+<g font-size="16" font-weight="700" fill="#1a202c"><text x="80" y="96">원본</text><text x="380" y="96">암호문</text><text x="680" y="96">원본</text><text x="80" y="261">원본</text><text x="380" y="261">암호문</text><text x="680" y="261">원본</text></g>
+<g stroke="#4a5568" stroke-width="2" marker-end="url(#a)"><path d="M142 90H317"/><path d="M442 90H617"/><path d="M142 255H317"/><path d="M442 255H617"/></g>
+<g font-size="15" font-weight="700"><g fill="#2b6cb0"><text x="230" y="78">비밀키 A</text><text x="530" y="78">비밀키 A</text></g><text x="230" y="243" fill="#2f855a">받는 쪽의 공개키</text><text x="530" y="243" fill="#c53030">받는 쪽의 개인키</text></g>
+<g font-size="13" fill="#4a5568"><text x="380" y="145">빠르다. 대신 비밀키 A를 상대에게 안전하게 전해야 한다</text><text x="380" y="310">느리다. 대신 공개키는 누구에게나 알려도 된다</text></g>
+</svg>
