@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="250" fill="#ffffff"/>
+<g stroke-width="2"><rect x="20" y="90" width="170" height="70" rx="8" fill="#fdf1e3" stroke="#b7631b"/><rect x="570" y="20" width="170" height="70" rx="8" fill="#e8f1fc" stroke="#2b6cb0"/><rect x="570" y="160" width="170" height="70" rx="8" fill="#fdecec" stroke="#c53030"/></g>
+<g font-size="16" font-weight="700" fill="#1a202c"><text x="105" y="122">관리자 브라우저</text><text x="655" y="61">관제 서버</text><text x="655" y="201">공격자 사이트</text></g>
+<text x="105" y="145" font-size="13" fill="#b7631b">로그인 쿠키 보관 중</text>
+<g stroke="#4a5568" stroke-width="2" marker-end="url(#a)"><path d="M192 140L567 200"/><path d="M192 108L567 50"/></g>
+<g font-size="14" fill="#2d3748"><text x="350" y="200">1. 경품 링크가 있는 페이지를 연다</text></g>
+<g font-size="14" font-weight="700" fill="#c53030"><text x="350" y="40">2. 링크를 누르면 "카메라 꺼" 요청이 나가고</text><text x="350" y="60">브라우저가 로그인 쿠키를 자동으로 붙인다</text></g>
+</svg>
