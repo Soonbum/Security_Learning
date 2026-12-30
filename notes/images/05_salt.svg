@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="340" fill="#ffffff"/>
+<g font-size="17" font-weight="700" fill="#1a202c" text-anchor="start"><text x="20" y="28">솔트 없음: 비밀번호가 같으면 해시도 같다</text><text x="20" y="198">솔트 있음: 비밀번호가 같아도 해시가 다르다</text></g>
+<g stroke-width="2" fill="#f7fafc" stroke="#4a5568">
+<rect x="20" y="46" width="290" height="44" rx="8"/><rect x="20" y="102" width="290" height="44" rx="8"/><rect x="20" y="216" width="290" height="44" rx="8"/><rect x="20" y="272" width="290" height="44" rx="8"/></g>
+<g stroke-width="2"><g fill="#fdecec" stroke="#c53030"><rect x="480" y="46" width="260" height="44" rx="8"/><rect x="480" y="102" width="260" height="44" rx="8"/></g><g fill="#e9f7ee" stroke="#2f855a"><rect x="480" y="216" width="260" height="44" rx="8"/><rect x="480" y="272" width="260" height="44" rx="8"/></g></g>
+<g font-size="15" fill="#1a202c"><text x="165" y="73">철수: hello1234</text><text x="165" y="129">영희: hello1234</text><text x="165" y="243"><tspan>철수: </tspan><tspan font-weight="700" fill="#b7631b">k7Qx</tspan><tspan> + hello1234</tspan></text><text x="165" y="299"><tspan>영희: </tspan><tspan font-weight="700" fill="#b7631b">9mTz</tspan><tspan> + hello1234</tspan></text>
+<text x="610" y="73">d53d8d06…</text><text x="610" y="129">d53d8d06…</text><text x="610" y="243">92c6ad9f…</text><text x="610" y="299">e2af95ca…</text></g>
+<g stroke="#4a5568" stroke-width="2" marker-end="url(#a)"><path d="M312 68H477"/><path d="M312 124H477"/><path d="M312 238H477"/><path d="M312 294H477"/></g>
+<g font-size="13" fill="#4a5568"><text x="394" y="60">SHA-256</text><text x="394" y="116">SHA-256</text><text x="394" y="230">SHA-256</text><text x="394" y="286">SHA-256</text></g>
+</svg>
