@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="300" fill="#ffffff"/>
+<g font-size="17" font-weight="700" fill="#1a202c" text-anchor="start"><text x="20" y="28">인증서가 없으면: 가짜 공개키를 알아챌 수 없다</text><text x="20" y="178">인증서가 있으면: 이름과 서명이 맞지 않아 연결을 끊는다</text></g>
+<g stroke-width="2">
+<rect x="20" y="50" width="130" height="56" rx="8" fill="#e8f1fc" stroke="#2b6cb0"/><rect x="305" y="50" width="150" height="56" rx="8" fill="#fdecec" stroke="#c53030"/><rect x="610" y="50" width="130" height="56" rx="8" fill="#e9f7ee" stroke="#2f855a"/>
+<rect x="20" y="200" width="130" height="56" rx="8" fill="#e8f1fc" stroke="#2b6cb0"/><rect x="305" y="200" width="150" height="56" rx="8" fill="#fdecec" stroke="#c53030"/><rect x="610" y="200" width="130" height="56" rx="8" fill="#e9f7ee" stroke="#2f855a"/></g>
+<g font-size="16" font-weight="700" fill="#1a202c"><text x="85" y="84">사용자</text><text x="380" y="84">중간의 공격자</text><text x="675" y="84">진짜 서버</text><text x="85" y="234">사용자</text><text x="380" y="234">중간의 공격자</text><text x="675" y="234">진짜 서버</text></g>
+<g stroke="#4a5568" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"><path d="M154 78H301"/><path d="M459 78H606"/></g>
+<path d="M301 228H154" stroke="#4a5568" stroke-width="2" stroke-dasharray="7 5"/>
+<g stroke="#c53030" stroke-width="4"><path d="M218 218L238 238"/><path d="M238 218L218 238"/></g>
+<g font-size="13" fill="#4a5568"><text x="228" y="66">공격자의 공개키</text><text x="532" y="66">서버의 공개키</text><text x="380" y="130">양쪽 통신을 풀어 읽고 다시 암호화해 전달한다</text><text x="228" y="206">가짜 인증서</text><text x="380" y="282">공격자는 남의 도메인으로 인증 기관의 서명을 받을 수 없다</text></g>
+</svg>
