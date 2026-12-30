@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="230" fill="#ffffff"/>
+<g stroke-width="2">
+<rect x="20" y="50" width="110" height="70" rx="8" fill="#f7fafc" stroke="#4a5568"/>
+<rect x="185" y="40" width="165" height="90" rx="8" fill="#e8f1fc" stroke="#2b6cb0"/>
+<rect x="405" y="40" width="165" height="90" rx="8" fill="#fdf1e3" stroke="#b7631b"/>
+<rect x="625" y="50" width="115" height="70" rx="8" fill="#e9f7ee" stroke="#2f855a"/>
+</g>
+<g font-size="17" font-weight="700" fill="#1a202c"><text x="75" y="91">요청</text><text x="267" y="76">1. 인증</text><text x="487" y="76">2. 인가</text><text x="682" y="91">영상 전송</text></g>
+<g font-size="15" fill="#1a202c"><text x="267" y="106">너는 누구인가?</text><text x="487" y="106">이걸 해도 되는가?</text></g>
+<g stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M132 85H182"/><path d="M352 85H402"/><path d="M572 85H622"/><path d="M267 132V168"/><path d="M487 132V168"/></g>
+<g font-size="15" font-weight="700" fill="#c53030"><text x="267" y="190">401 거절</text><text x="487" y="190">403 거절</text></g>
+<g font-size="13" fill="#4a5568"><text x="267" y="212">로그인이 필요함</text><text x="487" y="212">로그인했지만 권한 없음</text></g>
+</svg>
