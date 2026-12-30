@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="210" fill="#ffffff"/>
+<g stroke-width="2"><rect x="20" y="40" width="140" height="64" rx="8" fill="#fdecec" stroke="#c53030"/><rect x="310" y="40" width="140" height="64" rx="8" fill="#e8f1fc" stroke="#2b6cb0"/><rect x="600" y="40" width="140" height="64" rx="8" fill="#fdf1e3" stroke="#b7631b"/></g>
+<g font-size="16" font-weight="700" fill="#1a202c"><text x="90" y="78">공격자</text><text x="380" y="78">관제 서버</text><text x="670" y="78">관리자 브라우저</text></g>
+<g stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M162 72H307"/><path d="M452 72H597"/><path d="M670 106V150H382V108"/></g>
+<g font-size="13" fill="#2d3748"><text x="234" y="50">1. 코드가 든</text><text x="234" y="64">메모를 저장</text><text x="524" y="50">2. 메모가 화면에</text><text x="524" y="64">표시됨</text></g>
+<text x="526" y="174" font-size="14" font-weight="700" fill="#c53030">3. 코드가 관리자 권한으로 서버에 명령</text>
+</svg>

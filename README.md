@@ -15,6 +15,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 | 5강 | 해시와 비밀번호 저장 | 2026-12-30 |
 | 6강 | 인증서와 TLS | 2026-12-30 |
 | 7강 | SQL 인젝션 | 2026-12-30 |
+| 8강 | XSS | 2026-12-30 |
 
 ## 실습
 
@@ -22,6 +23,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 
 - [7강 SQL 인젝션](practice/07_sql_injection.py): `python practice/07_sql_injection.py`
 - [7강 문제 풀이: 따옴표를 지우면 안전할까?](practice/07_quiz_quote_removal.py): `python practice/07_quiz_quote_removal.py`
+- [8강 XSS](practice/08_xss.html): 파일을 내려받아 브라우저로 엽니다
 
 ## 대화 기록
 
