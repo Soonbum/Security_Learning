@@ -17,6 +17,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 | 7강 | SQL 인젝션 | 2026-12-30 |
 | 8강 | XSS | 2026-12-30 |
 | 9강 | CSRF | 2026-12-30 |
+| 10강 | 파일 업로드와 경로 조작 | 2026-12-30 |
 
 ## 실습
 
@@ -26,6 +27,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 - [7강 문제 풀이: 따옴표를 지우면 안전할까?](practice/07_quiz_quote_removal.py): `python practice/07_quiz_quote_removal.py`
 - [8강 XSS](practice/08_xss.html): 파일을 내려받아 브라우저로 엽니다
 - [9강 CSRF](practice/09_csrf.py): `python practice/09_csrf.py` 실행 후 화면의 안내를 따릅니다
+- [10강 경로 조작](practice/10_path_traversal.py): `python practice/10_path_traversal.py`
 
 ## 대화 기록
 
