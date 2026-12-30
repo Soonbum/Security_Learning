@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f855a"/></marker><marker id="x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c53030"/></marker></defs>
+<rect width="760" height="330" fill="#ffffff"/>
+<g stroke-width="2"><rect x="20" y="30" width="190" height="80" rx="10" fill="#fdf1e3" stroke="#b7631b"/><rect x="20" y="220" width="190" height="80" rx="10" fill="#e8f1fc" stroke="#2b6cb0"/><rect x="550" y="30" width="190" height="80" rx="10" fill="#e9f7ee" stroke="#2f855a"/><rect x="550" y="220" width="190" height="80" rx="10" fill="#f7fafc" stroke="#4a5568"/><rect x="325" y="115" width="110" height="100" rx="10" fill="#1a202c" stroke="#1a202c"/></g>
+<g font-size="16" font-weight="700" fill="#1a202c"><text x="115" y="66">카메라망</text><text x="115" y="256">업무망</text><text x="645" y="66">서버망</text><text x="645" y="256">인터넷</text><text x="380" y="171" fill="#ffffff">방화벽</text></g>
+<g font-size="13" fill="#4a5568"><text x="115" y="90">야외 카메라</text><text x="115" y="280">직원 PC</text><text x="645" y="90">관제 서버, DB</text><text x="645" y="280">외부</text></g>
+<g stroke="#2f855a" stroke-width="2.5" fill="none" marker-end="url(#a)"><path d="M212 80L322 135"/><path d="M437 135L547 75"/><path d="M212 250L322 198"/></g>
+<g stroke="#c53030" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#x)"><path d="M115 113V217"/><path d="M547 255L438 200"/></g>
+<g font-size="13" font-weight="700"><g fill="#2f855a"><text x="282" y="88">영상 전송만</text><text x="282" y="250">관제 화면만</text></g><g fill="#c53030"><text x="150" y="170">차단</text><text x="490" y="250">차단</text></g></g>
+</svg>

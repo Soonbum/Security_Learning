@@ -20,6 +20,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 | 10강 | 파일 업로드와 경로 조작 | 2026-12-30 |
 | 11강 | 웹 보안 종합 점검 | 2026-12-30 |
 | 12강 | 네트워크 보안 (1): 엿보기와 사칭 | 2026-12-30 |
+| 13강 | 네트워크 보안 (2): 방화벽과 망 분리 | 2026-12-30 |
 
 ## 실습
 
@@ -32,6 +33,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 - [10강 경로 조작](practice/10_path_traversal.py): `python practice/10_path_traversal.py`
 - [10강 문제 풀이: 사진 검사는 어디까지 막아 줄까?](practice/10_image_check.py): `pip install pillow` 후 `python practice/10_image_check.py`
 - [12강 엿보기: HTTP와 HTTPS 비교](practice/12_sniffing.py): `pip install cryptography` 후 `python practice/12_sniffing.py`
+- [13강 방화벽 규칙](practice/13_firewall.py): `python practice/13_firewall.py`
 
 ## 대화 기록
 
