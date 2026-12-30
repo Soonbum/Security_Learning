@@ -21,6 +21,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 연습용 환경에서만 실행합니다. 허가받지 않은 시스템에 사용하면 안 됩니다.
 
 - [7강 SQL 인젝션](practice/07_sql_injection.py): `python practice/07_sql_injection.py`
+- [7강 문제 풀이: 따옴표를 지우면 안전할까?](practice/07_quiz_quote_removal.py): `python practice/07_quiz_quote_removal.py`
 
 ## 대화 기록
 
