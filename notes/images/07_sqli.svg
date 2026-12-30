@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<rect width="760" height="290" fill="#ffffff"/>
+<g font-size="17" font-weight="700" fill="#1a202c"><text x="20" y="28">이어 붙이기: 입력의 일부가 명령이 된다</text><text x="20" y="158">따로 보내기: 입력은 끝까지 값이다</text></g>
+<rect x="20" y="44" width="720" height="66" rx="8" fill="#f7fafc" stroke="#4a5568" stroke-width="2"/>
+<rect x="20" y="174" width="470" height="66" rx="8" fill="#f7fafc" stroke="#4a5568" stroke-width="2"/>
+<rect x="510" y="174" width="230" height="66" rx="8" fill="#e9f7ee" stroke="#2f855a" stroke-width="2"/>
+<g font-size="17" fill="#1a202c" xml:space="preserve"><text x="40" y="83">SELECT … WHERE zone = '<tspan fill="#2f855a" font-weight="700">A</tspan><tspan fill="#c53030" font-weight="700">' OR '1'='1</tspan>'</text><text x="40" y="213">SELECT … WHERE zone = <tspan font-weight="700" fill="#2b6cb0">?</tspan></text><text x="625" y="213" text-anchor="middle" fill="#2f855a" font-weight="700">A' OR '1'='1</text></g>
+<g font-size="13"><text x="20" y="130" fill="#c53030">빨간 부분을 DB가 명령으로 읽어, 조건이 항상 참이 된다</text><text x="20" y="262" fill="#4a5568">문장의 뼈대가 먼저 정해진다</text><text x="510" y="262" fill="#4a5568">값은 나중에 끼워지고, 명령이 될 수 없다</text></g>
+</svg>
