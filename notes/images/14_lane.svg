@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker></defs>
+<rect width="760" height="270" fill="#ffffff"/>
+<g font-size="17" font-weight="700" fill="#1a202c" text-anchor="start"><text x="20" y="28">한 줄로 서면: 경보가 공격 요청 뒤에서 기다린다</text><text x="20" y="138">전용 줄이 있으면: 경보가 먼저 처리된다</text></g>
+<g fill="#edf2f7" stroke="#a0aec0"><rect x="100" y="48" width="70" height="40" rx="6"/><rect x="180" y="48" width="70" height="40" rx="6"/><rect x="260" y="48" width="70" height="40" rx="6"/><rect x="340" y="48" width="70" height="40" rx="6"/><rect x="420" y="48" width="70" height="40" rx="6"/><rect x="180" y="212" width="70" height="40" rx="6"/><rect x="260" y="212" width="70" height="40" rx="6"/><rect x="340" y="212" width="70" height="40" rx="6"/><rect x="420" y="212" width="70" height="40" rx="6"/></g>
+<g fill="#fdecec" stroke="#c53030" stroke-width="2"><rect x="20" y="48" width="70" height="40" rx="6"/><rect x="420" y="158" width="70" height="40" rx="6"/></g>
+<g fill="#e8f1fc" stroke="#2b6cb0" stroke-width="2"><rect x="600" y="43" width="130" height="50" rx="8"/><rect x="600" y="180" width="130" height="50" rx="8"/></g>
+<g font-size="14" fill="#4a5568"><text x="135" y="73">공격</text><text x="215" y="73">공격</text><text x="295" y="73">공격</text><text x="375" y="73">공격</text><text x="455" y="73">공격</text><text x="215" y="237">공격</text><text x="295" y="237">공격</text><text x="375" y="237">공격</text><text x="455" y="237">공격</text></g>
+<g font-size="14" font-weight="700" fill="#c53030"><text x="55" y="73">경보</text><text x="455" y="183">경보</text></g>
+<g font-size="16" font-weight="700" fill="#1a202c"><text x="665" y="74">서버</text><text x="665" y="211">서버</text></g>
+<g stroke="#4a5568" stroke-width="2" marker-end="url(#a)"><path d="M495 68H597"/><path d="M495 178L597 197"/><path d="M495 232L597 214"/></g>
+<text x="540" y="168" font-size="13" font-weight="700" fill="#c53030">먼저</text>
+</svg>

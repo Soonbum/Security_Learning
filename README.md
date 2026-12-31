@@ -21,6 +21,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 | 11강 | 웹 보안 종합 점검 | 2026-12-30 |
 | 12강 | 네트워크 보안 (1): 엿보기와 사칭 | 2026-12-30 |
 | 13강 | 네트워크 보안 (2): 방화벽과 망 분리 | 2026-12-30 |
+| 14강 | 네트워크 보안 (3): DDoS와 가용성 | 2026-12-31 |
 
 ## 실습
 
@@ -34,9 +35,12 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 - [10강 문제 풀이: 사진 검사는 어디까지 막아 줄까?](practice/10_image_check.py): `pip install pillow` 후 `python practice/10_image_check.py`
 - [12강 엿보기: HTTP와 HTTPS 비교](practice/12_sniffing.py): `pip install cryptography` 후 `python practice/12_sniffing.py`
 - [13강 방화벽 규칙](practice/13_firewall.py): `python practice/13_firewall.py`
+- [13강 문제 풀이: 차단 규칙은 앞에 둘까, 뒤에 둘까?](practice/13_quiz_rule_order.py): `python practice/13_quiz_rule_order.py`
+- [14강 과부하와 침입 경보](practice/14_overload.py): `python practice/14_overload.py`
 
 ## 대화 기록
 
 - [2026-12-28](conversation/2026-12-28.md)
 - [2026-12-29](conversation/2026-12-29.md)
 - [2026-12-30](conversation/2026-12-30.md)
+- [2026-12-31](conversation/2026-12-31.md)
