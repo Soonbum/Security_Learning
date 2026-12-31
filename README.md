@@ -23,6 +23,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 | 13강 | 네트워크 보안 (2): 방화벽과 망 분리 | 2026-12-30 |
 | 14강 | 네트워크 보안 (3): DDoS와 가용성 | 2026-12-31 |
 | 15강 | 시스템 보안 (1): 메모리와 버퍼 오버플로 | 2026-12-31 |
+| 16강 | 시스템 보안 (2): PC와 모바일 앱 | 2026-12-31 |
 
 ## 실습
 
@@ -39,6 +40,9 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 - [13강 문제 풀이: 차단 규칙은 앞에 둘까, 뒤에 둘까?](practice/13_quiz_rule_order.py): `python practice/13_quiz_rule_order.py`
 - [14강 과부하와 침입 경보](practice/14_overload.py): `python practice/14_overload.py`
 - [15강 버퍼 오버플로](practice/15_buffer_overflow.c): C 컴파일러(gcc)가 필요합니다. 실행 방법은 파일 첫머리에 있습니다
+- [15강 문제 풀이: 보낸 쪽이 적은 길이를 믿지 않기](practice/15_quiz_packet.c): 위와 같습니다
+- [16강 명령 인젝션](practice/16_command_injection.py): `python practice/16_command_injection.py`
+- [16강 업데이트 확인](practice/16_update_check.py): `pip install cryptography` 후 `python practice/16_update_check.py`
 
 ## 대화 기록
 
