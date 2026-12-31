@@ -24,6 +24,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 | 14강 | 네트워크 보안 (3): DDoS와 가용성 | 2026-12-31 |
 | 15강 | 시스템 보안 (1): 메모리와 버퍼 오버플로 | 2026-12-31 |
 | 16강 | 시스템 보안 (2): PC와 모바일 앱 | 2026-12-31 |
+| 17강 | 시스템 보안 (3): 권한 상승과 컨테이너 | 2026-12-31 |
 
 ## 실습
 
@@ -43,6 +44,7 @@ Claude와 대화하며 보안을 기초 이론부터 심화까지 공부한 기�
 - [15강 문제 풀이: 보낸 쪽이 적은 길이를 믿지 않기](practice/15_quiz_packet.c): 위와 같습니다
 - [16강 명령 인젝션](practice/16_command_injection.py): `python practice/16_command_injection.py`
 - [16강 업데이트 확인](practice/16_update_check.py): `pip install cryptography` 후 `python practice/16_update_check.py`
+- [17강 최소 권한](practice/17_least_privilege.py): 리눅스나 WSL(Windows Subsystem for Linux)에서 `sudo python3 practice/17_least_privilege.py`
 
 ## 대화 기록
 
